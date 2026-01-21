@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+        <color name="black">#FF000000</color>
+        <color name="white">#FFFFFFFF</color>
+
+
+        <color name="background_light">#F7FBFB</color>
+
+        <color name="gradient_start">#0FB3B0</color>
+        <color name="gradient_end">#4B2C7A</color>
+
+        <color name="login_button">#0FB3B0</color>
+
+        <color name="field_border">#FFBEBEAE</color>
+
+        <color name="text_primary">#4A4A4A</color>
+
+        <color name="text_button_primary">#FFFFFF</color>
+
+        <color name="app_name_text">#333333</color>
+
+</resources>

@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+
+
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity"
+    android:background="@color/background_light"
+
+    >
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="20dp"
+        android:background="@color/background_light"
+        android:orientation="vertical">
+
+
+    <ImageView
+        android:id="@+id/Logo"
+        android:layout_width="150dp"
+        android:layout_height="200dp"
+        android:layout_gravity="center"
+        android:src="@drawable/novacoll"
+        android:background="@color/background_light"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/roboto"
+        android:text="My Websites"
+        android:layout_gravity="center"
+        android:textColor="@color/app_name_text"
+        android:textSize="34sp"
+        android:textStyle="bold">
+
+    </TextView>
+
+        <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="15dp"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Email"
+        android:layout_marginTop="10dp"
+        >
+
+    </TextView>
+
+        <EditText
+            android:id="@+id/email"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:backgroundTint="@color/gradient_start"
+            android:drawableLeft="@drawable/email_icon"
+            android:drawablePadding="10dp"
+            android:fontFamily="@font/roboto_condensed_regular"
+            android:hint="Enter your email address"
+            android:inputType="textEmailAddress"
+            android:padding="0dp"
+            android:textColorHint="@color/black">
+
+        </EditText>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Password"
+        android:layout_marginTop="10dp"
+        >
+
+    </TextView>
+
+        <EditText
+            android:id="@+id/password"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:backgroundTint="@color/gradient_start"
+            android:drawableStart="@drawable/password_icon"
+            android:drawableEnd="@drawable/view_hide_icon"
+            android:drawablePadding="10dp"
+            android:fontFamily="@font/roboto_condensed_regular"
+            android:hint="Enter your password"
+            android:inputType="textPassword"
+            android:padding="0dp"
+            android:textColorHint="@color/black">
+
+        </EditText>
+
+
+
+        <CheckBox
+            android:id="@+id/agreed"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Agreed to our Terms and Condition"
+            android:textColor="@color/text_primary"
+            android:fontFamily="@font/roboto"
+            >
+        </CheckBox>
+
+
+        <Button
+            android:id="@+id/login"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/login_button"
+            android:fontFamily="@font/roboto_medium"
+            android:text="Login"
+            android:textColor="@color/text_button_primary"
+            android:textSize="18sp"
+            app:cornerRadius="5dp">
+
+        </Button>
+
+        <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="50dp"
+        android:text="All rights reserved. Copyright © HasanE."
+        android:textSize="14sp"
+        android:fontFamily="@font/roboto"
+        android:textStyle="bold"
+        >
+    </TextView>
+    </LinearLayout>
+</LinearLayout>
